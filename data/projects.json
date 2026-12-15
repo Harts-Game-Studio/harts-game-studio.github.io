@@ -1,1 +1,81 @@
-[]
+[
+  {
+    "id": "rock-paper-scissors",
+    "creatorId": "studio-development-samples",
+    "title": "Rock Paper Scissors",
+    "summary": "Animated preview of a rock-paper-scissors interface. Temporary development sample; title and category are provisional.",
+    "disciplines": [
+      "Programming",
+      "Game design"
+    ],
+    "tools": [
+      "Unity"
+    ],
+    "thumbnail": "assets/projects/rock-paper-scissors/thumbnail.png",
+    "thumbnailAlt": "Rock-paper-scissors game interface with player and computer choices",
+    "featureRank": 9001,
+    "animation": "assets/projects/rock-paper-scissors/gameplay.gif"
+  },
+  {
+    "id": "city-driving-prototype",
+    "creatorId": "studio-development-samples",
+    "title": "City Driving Prototype",
+    "summary": "Still preview of a vehicle in a city scene. Temporary development sample; title and category are provisional.",
+    "disciplines": [
+      "Game design",
+      "Programming"
+    ],
+    "tools": [
+      "Unity"
+    ],
+    "thumbnail": "assets/projects/city-driving-prototype/thumbnail.png",
+    "thumbnailAlt": "Vehicle surrounded by buildings in a game editor",
+    "featureRank": 9002
+  },
+  {
+    "id": "flower-environment-study",
+    "creatorId": "studio-development-samples",
+    "title": "Flower Environment Study",
+    "summary": "Still preview of a flower-filled environment scene. Temporary development sample; title and category are provisional.",
+    "disciplines": [
+      "Game art"
+    ],
+    "tools": [
+      "Unity"
+    ],
+    "thumbnail": "assets/projects/flower-environment-study/thumbnail.png",
+    "thumbnailAlt": "Flowers on a grassy terrain in a game editor",
+    "featureRank": 9003
+  },
+  {
+    "id": "airplane-programming-challenge",
+    "creatorId": "studio-development-samples",
+    "title": "Airplane Programming Challenge",
+    "summary": "Still preview of a flight prototype in a game editor. Temporary development sample; title and category are provisional.",
+    "disciplines": [
+      "Programming"
+    ],
+    "tools": [
+      "Unity"
+    ],
+    "thumbnail": "assets/projects/airplane-programming-challenge/thumbnail.png",
+    "thumbnailAlt": "Flight prototype with mountains and editor panels",
+    "featureRank": 9004
+  },
+  {
+    "id": "driving-simulator",
+    "creatorId": "studio-development-samples",
+    "title": "Driving Simulator",
+    "summary": "Still preview of a road and vehicle prototype. Temporary development sample; title and category are provisional.",
+    "disciplines": [
+      "Programming",
+      "Game design"
+    ],
+    "tools": [
+      "Unity"
+    ],
+    "thumbnail": "assets/projects/driving-simulator/thumbnail.png",
+    "thumbnailAlt": "Vehicle on a road against a mountain backdrop",
+    "featureRank": 9005
+  }
+]

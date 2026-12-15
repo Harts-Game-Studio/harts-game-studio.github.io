@@ -20,5 +20,24 @@
     "skills": [],
     "tools": [],
     "status": "Profile preview"
+  },
+  {
+    "id": "studio-development-samples",
+    "name": "HART Game Studio — Development Samples",
+    "initials": "HS",
+    "type": "Development sample",
+    "cohort": "Not applicable",
+    "role": "Temporary website test collection; not an attributed student or faculty portfolio.",
+    "disciplines": [
+      "Game art",
+      "Programming",
+      "Game design"
+    ],
+    "interests": [],
+    "skills": [],
+    "tools": [
+      "Unity"
+    ],
+    "status": "Development preview"
   }
 ]
