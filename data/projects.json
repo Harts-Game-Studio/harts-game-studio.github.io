@@ -20,7 +20,7 @@
     "id": "city-driving-prototype",
     "creatorId": "studio-development-samples",
     "title": "City Driving Prototype",
-    "summary": "Still preview of a vehicle in a city scene. Temporary development sample; title and category are provisional.",
+    "summary": "Animated preview of a vehicle in a city scene. Temporary development sample; title and category are provisional.",
     "disciplines": [
       "Game design",
       "Programming"
@@ -30,13 +30,14 @@
     ],
     "thumbnail": "assets/projects/city-driving-prototype/thumbnail.png",
     "thumbnailAlt": "Vehicle surrounded by buildings in a game editor",
-    "featureRank": 9002
+    "featureRank": 9002,
+    "animation": "assets/projects/city-driving-prototype/keepScore.gif"
   },
   {
     "id": "flower-environment-study",
     "creatorId": "studio-development-samples",
     "title": "Flower Environment Study",
-    "summary": "Still preview of a flower-filled environment scene. Temporary development sample; title and category are provisional.",
+    "summary": "Animated preview of a flower-filled environment scene. Temporary development sample; title and category are provisional.",
     "disciplines": [
       "Game art"
     ],
@@ -45,13 +46,14 @@
     ],
     "thumbnail": "assets/projects/flower-environment-study/thumbnail.png",
     "thumbnailAlt": "Flowers on a grassy terrain in a game editor",
-    "featureRank": 9003
+    "featureRank": 9003,
+    "animation": "assets/projects/flower-environment-study/flowers.gif"
   },
   {
     "id": "airplane-programming-challenge",
     "creatorId": "studio-development-samples",
     "title": "Airplane Programming Challenge",
-    "summary": "Still preview of a flight prototype in a game editor. Temporary development sample; title and category are provisional.",
+    "summary": "Animated preview of a flight prototype in a game editor. Temporary development sample; title and category are provisional.",
     "disciplines": [
       "Programming"
     ],
@@ -60,13 +62,14 @@
     ],
     "thumbnail": "assets/projects/airplane-programming-challenge/thumbnail.png",
     "thumbnailAlt": "Flight prototype with mountains and editor panels",
-    "featureRank": 9004
+    "featureRank": 9004,
+    "animation": "assets/projects/airplane-programming-challenge/airplane.gif"
   },
   {
     "id": "driving-simulator",
     "creatorId": "studio-development-samples",
     "title": "Driving Simulator",
-    "summary": "Still preview of a road and vehicle prototype. Temporary development sample; title and category are provisional.",
+    "summary": "Animated preview of a road and vehicle prototype. Temporary development sample; title and category are provisional.",
     "disciplines": [
       "Programming",
       "Game design"
@@ -76,6 +79,7 @@
     ],
     "thumbnail": "assets/projects/driving-simulator/thumbnail.png",
     "thumbnailAlt": "Vehicle on a road against a mountain backdrop",
-    "featureRank": 9005
+    "featureRank": 9005,
+    "animation": "assets/projects/driving-simulator/bus driving.gif"
   }
 ]
