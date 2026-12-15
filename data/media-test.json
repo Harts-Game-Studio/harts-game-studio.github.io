@@ -1,0 +1,23 @@
+{
+  "creator": {
+    "id": "studio-media-test",
+    "name": "HART Game Studio \u00b7 Test fixture",
+    "type": "Faculty"
+  },
+  "project": {
+    "id": "media-playback-test",
+    "creatorId": "studio-media-test",
+    "title": "GIF playback test",
+    "summary": "Temporary technical test using an original synthetic animation. This is not student or faculty portfolio work.",
+    "disciplines": [
+      "Media test"
+    ],
+    "tools": [
+      "GIF"
+    ],
+    "thumbnail": "assets/projects/media-playback-test/thumbnail.png",
+    "thumbnailAlt": "Synthetic test image with a square and frame counter",
+    "animation": "assets/projects/media-playback-test/playback.gif",
+    "featureRank": 99999
+  }
+}
