@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="HART Game Studio portfolio showcase — student and faculty work in game design, software engineering and creative technology." name="description"/>
+<meta content="dark" name="color-scheme"/>
+<meta content="#10182c" name="theme-color"/>
+<title>Discover our talent | HART Game Studio</title>
+<link href="css/styles.css" rel="stylesheet"/>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="header"><div class="wrap header-inner">
+<a aria-label="HART Game Studio home" class="brand" href="index.html"><span aria-hidden="true" class="mark">H+</span><span><strong>HART GAME STUDIO</strong><small>SOFTWARE ENGINEERING &amp; GAME DESIGN</small></span></a>
+<button aria-controls="navigation" aria-expanded="false" class="menu" hidden="" id="menu" type="button">Menu</button>
+<nav aria-label="Main navigation" class="nav" id="navigation"><a aria-current="page" href="talent.html">Talent</a><a href="projects.html">Projects</a><a href="faculty.html">Faculty</a><a href="games.html">Games</a><a href="studio.html">Studio</a><a href="about.html">About</a><a class="vault" href="student-access.html">Student access</a></nav>
+</div></header>
+<main class="wrap page-shell" id="main"><section aria-labelledby="talent-title" class="section" id="talent">
+<div class="section-head"><div><p class="eyebrow">People behind the work</p><h1 class="page-heading" id="talent-title">Discover our talent</h1><p>Find creators by career interests, graduation cohort and demonstrated skills. Only approved student profiles will be published.</p></div></div>
+<div aria-label="Search talent directory" class="directory-controls" role="search">
+<div class="field search-field"><label for="talent-search">Search names, interests, skills or software</label><input autocomplete="off" id="talent-search" placeholder="e.g. animation, Unity, C#" type="search"/></div>
+<div class="field"><label for="talent-type">Creator type</label><select id="talent-type"><option value="">All creators</option><option>Student</option><option>Faculty</option></select></div>
+<div class="field"><label for="talent-discipline">Career discipline</label><select id="talent-discipline"><option value="">All disciplines</option><option>Programming</option><option>Game design</option><option>Game art</option><option>Animation</option><option>Technical art</option><option>Visual effects</option><option>UI / UX</option><option>Game audio</option><option>Production &amp; QA</option></select></div>
+<div class="field"><label for="talent-cohort">Graduating class</label><select id="talent-cohort"><option value="">All cohorts</option><option>2029</option><option>2030</option><option>Faculty</option></select></div>
+</div><div class="directory-toolbar"><p aria-live="polite" id="talent-count" role="status">Loading directory…</p><button class="reset" id="talent-reset" type="button">Reset filters</button></div>
+<div class="grid directory-grid" id="talent-results"></div><noscript><p>JavaScript is needed for filtering. <a href="faculty.html">View instructor profile preview.</a></p></noscript>
+<p class="directory-note">Student profiles are not yet published. The instructor preview is included for testing; career interests are not verified proficiency claims.</p></section></main>
+<footer class="footer"><div class="wrap footer-inner"><div><strong>HART GAME STUDIO</strong>Software Engineering &amp; Game Design · Development preview v0.5<br/>Health, Arts, Robotics and Technology High School</div><div><a href="https://www.hartshs.org/">School website</a> · <a href="#main">Back to top ↑</a></div></div></footer>
+
+
+
+<script defer="True" src="js/main.js"></script><script defer="True" src="js/talent.js"></script></body>
+</html>
